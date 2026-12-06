@@ -10,6 +10,8 @@ A little Chrome extension that smooths out the bits of Gmail that bug me. Right 
 
 ## What direct links does 🔗
 
+![A shipping email in Gmail with the pointer on Track your parcel, and the real tracking address showing in Chrome's status bar](docs/links.png)
+
 Gmail sends every link in an email through `https://www.google.com/url?q=...`, and sometimes stops you on a "Redirect Notice" page on the way. This rewrites the links before you click them:
 
 - **Gmail's swap is switched off.** Gmail keeps the real address in the link and its redirect in a `data-saferedirecturl` attribute, then swaps the redirect in the moment you press the mouse. That attribute gets removed, so there's nothing to swap.
@@ -23,6 +25,8 @@ What it leaves alone 🙅:
 - **Every other link.** Ordinary links, Gmail's own buttons and anything outside `mail.google.com` aren't touched.
 
 ## What answered invites does 📅
+
+![A meeting invite answered Yes in Gmail, with Gmail's "Conversation moved to Bin" message underneath](docs/invites.png)
 
 Gmail keeps an invite in your inbox after you've replied to it. This bins it for you, once Gmail has actually recorded your reply:
 
@@ -38,6 +42,8 @@ What it leaves alone 🙅:
 - **Invites you answer from the inbox list.** Only ones you open.
 
 ## What reported phishing does 🎣
+
+![A phishing email in Gmail with the pointer on Report phishing in the yellow warning box, and Gmail's "Conversation moved to Bin" message underneath](docs/phishing.png)
 
 Gmail's "Report phishing" sends the report and then parks the email in Spam, or leaves it there if that's where it already was. This finishes the job:
 
