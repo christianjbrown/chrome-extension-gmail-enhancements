@@ -58,6 +58,10 @@ What it leaves alone 🙅:
 
 ## Install it 🔧
 
+It's on the [Chrome Web Store](https://chromewebstore.google.com/detail/jddpjhapemcipogcfoiknibmaenfelij). Hit **Add to Chrome**, then reload any Gmail tab you already had open. Chrome keeps it up to date for you.
+
+### Or build it yourself 🛠️
+
 You need [Node.js](https://nodejs.org) 22 or newer, and Chrome 126 or newer.
 
 1. Grab the code and build it:
@@ -76,7 +80,7 @@ You need [Node.js](https://nodejs.org) 22 or newer, and Chrome 126 or newer.
 4. Click **Load unpacked** and pick the `dist` folder.
 5. Reload any Gmail tab you already had open.
 
-### Updating 🔄
+#### Updating a build 🔄
 
 ```bash
 git pull
